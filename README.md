@@ -9,7 +9,7 @@
 <br />
 
 <p align="center">
-  <img src="assets/now-playing.svg" width="100%" alt="Now playing: Software Development Engineer at Bimaplan. 5,00,000+ policies a month through 5 insurer APIs and 10+ partners, 98% lower AI claims cost with a Claude-only pipeline, 99.9% faster document generation." />
+  <img src="assets/now-playing.svg" width="100%" alt="Now playing: Software Development Engineer at Bimaplan, with three film frames: I love you 3000, I can do this all day, and the snap." />
 </p>
 
 <br />

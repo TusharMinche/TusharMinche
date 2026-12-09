@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
   <title id="t">Now playing: Software Development Engineer at Bimaplan</title>
-  <desc id="d">Software Development Engineer at Bimaplan since Nov 2025, intern then SDE. 5,00,000+ policies a month through 5 insurer APIs and 10+ partners. 98% lower AI claims cost with a Claude-only pipeline. 99.9% faster document generation, from 1 hour to seconds.</desc>
+  <desc id="d">Software Development Engineer at Bimaplan since Nov 2025, intern then SDE. Three film frames: 3000, I love you 3000, my test suite 3001. All day, I can do this all day, my debugging stamina. Snap, half the bugs gone, the other half next sprint.</desc>
   <style>
     svg { --ink: #0b0b0c; --strip: #18181a; --hole: #0b0b0c; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a;
           --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -41,20 +41,20 @@
 
   <g class="in f1">
     <rect class="frame" x="60" y="188" width="280" height="106" rx="3"/>
-    <text class="num" x="80" y="230">5,00,000+</text>
-    <text class="cap" x="80" y="256">policies a month through 5 insurer</text>
-    <text class="cap" x="80" y="276">APIs and 10+ onboarded partners</text>
+    <text class="num" x="80" y="230">3000</text>
+    <text class="cap" x="80" y="256">I love you 3000.</text>
+    <text class="cap" x="80" y="276">My test suite, 3001.</text>
   </g>
   <g class="in f2">
     <rect class="frame" x="360" y="188" width="280" height="106" rx="3"/>
-    <text class="num" x="380" y="230">98%</text>
-    <text class="cap" x="380" y="256">lower AI claims cost after moving</text>
-    <text class="cap" x="380" y="276">to a Claude-only pipeline</text>
+    <text class="num" x="380" y="230">All day</text>
+    <text class="cap" x="380" y="256">I can do this all day:</text>
+    <text class="cap" x="380" y="276">my debugging stamina</text>
   </g>
   <g class="in f3">
     <rect class="frame" x="660" y="188" width="280" height="106" rx="3"/>
-    <text class="num" x="680" y="230">99.9%</text>
-    <text class="cap" x="680" y="256">faster document generation,</text>
-    <text class="cap" x="680" y="276">1 hour down to seconds</text>
+    <text class="num" x="680" y="230">Snap</text>
+    <text class="cap" x="680" y="256">Half the bugs, gone.</text>
+    <text class="cap" x="680" y="276">The other half? Next sprint.</text>
   </g>
 </svg>
