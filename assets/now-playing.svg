@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t d">
+  <title id="t">Now playing: Software Development Engineer at Bimaplan</title>
+  <desc id="d">Software Development Engineer at Bimaplan since Nov 2025, intern then SDE. 5,00,000+ policies a month through 5 insurer APIs and 10+ partners. 98% lower AI claims cost with a Claude-only pipeline. 99.9% faster document generation, from 1 hour to seconds.</desc>
+  <style>
+    svg { --ink: #0b0b0c; --strip: #18181a; --hole: #0b0b0c; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a;
+          --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .bg { fill: var(--ink); }
+    .label { font: 400 15px var(--sans); fill: var(--muted); }
+    .title { font: 400 31px var(--serif); fill: var(--paper); }
+    .strip { fill: var(--strip); }
+    .hole { fill: var(--hole); }
+    .run { animation: run 1.1s linear infinite; }
+    .frame { fill: var(--ink); stroke: var(--gold); stroke-opacity: .28; }
+    .num { font: 400 36px var(--serif); fill: var(--gold); }
+    .cap { font: 400 14.5px var(--sans); fill: var(--paper); opacity: .82; }
+    .in { animation: rise 1.2s cubic-bezier(.2,.7,.2,1) backwards; }
+    .f1 { animation-delay: .5s; } .f2 { animation-delay: 1.1s; } .f3 { animation-delay: 1.7s; }
+    @keyframes run { from { transform: translateX(0); } to { transform: translateX(-28px); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .run, .in { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="holes" width="28" height="12" patternUnits="userSpaceOnUse">
+      <rect class="hole" x="7" y="2" width="14" height="8" rx="2"/>
+    </pattern>
+    <clipPath id="clip"><rect x="0" y="164" width="1000" height="152"/></clipPath>
+  </defs>
+  <rect class="bg" width="1000" height="340"/>
+
+  <text class="label" x="60" y="62">Now playing</text>
+  <text class="title" x="60" y="102">Software Development Engineer, Bimaplan</text>
+  <text class="label" x="60" y="132">A YC-backed insurtech. Nov 2025 to now: intern, then SDE from Apr 2026.</text>
+
+  <g clip-path="url(#clip)">
+    <rect class="strip" x="0" y="164" width="1000" height="152"/>
+    <g class="run">
+      <rect x="0" y="168" width="1056" height="12" fill="url(#holes)"/>
+      <rect x="0" y="300" width="1056" height="12" fill="url(#holes)"/>
+    </g>
+  </g>
+
+  <g class="in f1">
+    <rect class="frame" x="60" y="188" width="280" height="106" rx="3"/>
+    <text class="num" x="80" y="230">5,00,000+</text>
+    <text class="cap" x="80" y="256">policies a month through 5 insurer</text>
+    <text class="cap" x="80" y="276">APIs and 10+ onboarded partners</text>
+  </g>
+  <g class="in f2">
+    <rect class="frame" x="360" y="188" width="280" height="106" rx="3"/>
+    <text class="num" x="380" y="230">98%</text>
+    <text class="cap" x="380" y="256">lower AI claims cost after moving</text>
+    <text class="cap" x="380" y="276">to a Claude-only pipeline</text>
+  </g>
+  <g class="in f3">
+    <rect class="frame" x="660" y="188" width="280" height="106" rx="3"/>
+    <text class="num" x="680" y="230">99.9%</text>
+    <text class="cap" x="680" y="256">faster document generation,</text>
+    <text class="cap" x="680" y="276">1 hour down to seconds</text>
+  </g>
+</svg>

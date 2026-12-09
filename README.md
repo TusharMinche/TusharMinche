@@ -1,47 +1,60 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Tushar
-==============================================================================================================================
-
-Aspiring engineer and web developer in the making
-----------------------------------------------------
-
-Hi there! It's great to have you here on my GitHub profile. Let me introduce myself - I'm an aspiring AI and ML engineer with a background in computer engineering. During my diploma, I gained valuable experience in C++, web development, and Android development, which have been instrumental in shaping my career path.
-
-Currently, I am pursuing a bachelor's degree in AI and ML from Savitribai Phule Pune University. I have a keen interest in learning about new technologies and expanding my skill set. In October 2022, I participated in the Hacktoberfest 22 event organized by GitHub and DigitalOcean, where I successfully merged four pull requests. This experience was instrumental in enhancing my knowledge of open-source development and contributing to the community.
-
-Apart from technology, I have a passion for finance, startups, and the stock market. In my free time, you can often find me reading about the latest news and updates in these areas. I am also exploring the field of data science and hope to apply my knowledge to solve real-world problems in the future.
-
-My GitHub profile is a reflection of my passion for technology and my drive to learn and grow. I am constantly working on exciting new projects and learning new skills. Thank you for taking the time to visit my profile, and I look forward to collaborating with like-minded individuals and contributing to the open-source community.
-
-* 🌍  I'm based in India
-* ✉️  You can contact me at [tusharminche@gmail.com](mailto:tusharminche@gmail.com)
-* 🧠  I'm learning DSA
-* 🤝  I'm open to collaborating on Ambitious projects
-
-### Skills
-
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a>
-<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/php-colored.svg" width="36" height="36" alt="PHP" /></a>
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a>
+<p align="center">
+  <img src="assets/opening.svg" width="100%" alt="Tushar Minche: Software Development Engineer at a YC-backed insurtech, building with Next.js, Node.js, PostgreSQL and AI" />
 </p>
 
+<p align="center">
+  Full-stack engineer at <b>Bimaplan</b>, a YC-backed insurtech. I build insurer integrations, payment flows and AI pipelines that run in production, and real-time AI products on the side.
+</p>
 
-### Socials
+<br />
 
-<p align="left"> <a href="https://www.github.com/TusharMinche" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/tushar_minche" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/tushar-minche-0a9b51218/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.twitter.com/MincheTushar" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a></p>
+<p align="center">
+  <img src="assets/now-playing.svg" width="100%" alt="Now playing: Software Development Engineer at Bimaplan. 5,00,000+ policies a month through 5 insurer APIs and 10+ partners, 98% lower AI claims cost with a Claude-only pipeline, 99.9% faster document generation." />
+</p>
 
-[![An image of @tusharminche's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/tusharminche)](https://holopin.io/@tusharminche)
+<br />
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/TusharMinche/MeetTranslate"><img src="assets/meettranslate.svg" width="100%" alt="MeetTranslate: two-way live translation for Google Meet. 78 languages, 2.2 to 3.8 s median lag." /></a>
+      <br />
+      <sub>Chrome MV3 extension, Gemini Live, WebSockets, Next.js, PostgreSQL</sub>
+      <br />
+      <a href="https://github.com/TusharMinche/MeetTranslate">Code</a>
+      &nbsp;&nbsp;&nbsp;
+      <a href="https://github.com/TusharMinche/MeetTranslate/releases/latest">Install</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/TusharMinche/PrepPilot"><img src="assets/preppilot.svg" width="100%" alt="PrepPilot: AI mock interviews with real-time voice. 5 round types, 4 scoring criteria." /></a>
+      <br />
+      <sub>Next.js 16, tRPC, PostgreSQL, Drizzle, Clerk, Gemini Live</sub>
+      <br />
+      <a href="https://github.com/TusharMinche/PrepPilot">Code</a>
+      &nbsp;&nbsp;&nbsp;
+      <a href="https://preppilot-lyart.vercel.app/">Live</a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<p align="center">
+  <img src="assets/credits.svg" width="100%" alt="Skills: TypeScript, JavaScript, Python, C++, SQL. Node.js, NestJS, Express, tRPC, WebSockets. React, Next.js, Tailwind CSS. PostgreSQL, MongoDB, Redis, Drizzle ORM. AWS, Vercel, Docker. Claude, Gemini Live, OCR." />
+</p>
+
+<p align="center">
+  <img src="assets/the-end.svg" width="100%" alt="The end. Written, directed and shipped by Tushar Minche." />
+</p>
+
+<p align="center">
+  <a href="mailto:tusharminche@gmail.com">Email</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/tusharminche/">LinkedIn</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://tushar-minche.onrender.com/">Portfolio</a>
+</p>
+
+<p align="center">
+  <a href="https://holopin.io/@tusharminche"><img src="https://holopin.me/tusharminche" width="60%" alt="Holopin badges from Hacktoberfest and open-source events" /></a>
+</p>

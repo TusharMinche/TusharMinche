@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 700" width="480" height="700" role="img" aria-labelledby="t d">
+  <title id="t">PrepPilot</title>
+  <desc id="d">Movie poster for PrepPilot, an AI mock interview platform with real-time voice interviews on Gemini Live, Next.js 16, tRPC, PostgreSQL, Drizzle and Clerk. 5 round types, up to 150 most-asked problems per company, 4 scoring criteria.</desc>
+  <style>
+    svg { --ink: #0b0b0c; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a; --ember: #c46a4f;
+          --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .bg { fill: var(--ink); }
+    .label { font: 400 14px var(--sans); fill: var(--muted); }
+    .track { fill: none; stroke: var(--paper); stroke-opacity: .14; stroke-width: 6; stroke-linecap: round; }
+    .score { fill: none; stroke: var(--gold); stroke-width: 6; stroke-linecap: round; stroke-dasharray: 367.6 490; stroke-dashoffset: 92;
+             animation: fill 7s cubic-bezier(.4,0,.2,1) infinite; }
+    .b { fill: var(--ember); transform-box: fill-box; transform-origin: center; animation: talk 1.2s ease-in-out infinite; }
+    .w { font: 400 30px var(--serif); fill: var(--paper); opacity: 0; animation: cycle 10s infinite; }
+    .w1 { opacity: 1; animation-delay: 0s; } .w2 { animation-delay: 2s; } .w3 { animation-delay: 4s; } .w4 { animation-delay: 6s; } .w5 { animation-delay: 8s; }
+    .title { font: 400 50px var(--serif); fill: var(--paper); }
+    .tag { font: italic 18px var(--serif); fill: var(--muted); }
+    .rule { stroke: var(--gold); stroke-width: 1.2; }
+    .bill { font: 400 13px var(--sans); fill: var(--paper); opacity: .72; }
+    .fig { font: 400 24px var(--serif); fill: var(--gold); }
+    .cap { font: 400 12px var(--sans); fill: var(--muted); }
+    @keyframes fill { 0% { stroke-dashoffset: 367.6; } 55%, 85% { stroke-dashoffset: 92; } 100% { stroke-dashoffset: 367.6; } }
+    @keyframes talk { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+    @keyframes cycle { 0% { opacity: 0; } 4%, 16% { opacity: 1; } 20%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .score, .b, .w { animation: none; } .w1 { opacity: 1; } }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#c46a4f" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#c46a4f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="bg" width="480" height="700"/>
+  <rect width="480" height="420" fill="url(#glow)"/>
+  <rect x="12" y="12" width="456" height="676" fill="none" stroke="#d9b46a" stroke-opacity=".22"/>
+
+  <text class="label" x="240" y="56" text-anchor="middle">Now showing</text>
+
+  <!-- readiness dial with the interviewer's voice inside -->
+  <g transform="rotate(135 240 196)">
+    <circle class="track" cx="240" cy="196" r="78" stroke-dasharray="367.6 490"/>
+    <circle class="score" cx="240" cy="196" r="78"/>
+  </g>
+  <rect class="b" x="212" y="176" width="7" height="40" rx="3.5" style="animation-delay:-.2s"/>
+  <rect class="b" x="226" y="164" width="7" height="64" rx="3.5" style="animation-delay:-.6s"/>
+  <rect class="b" x="240" y="158" width="7" height="76" rx="3.5" style="animation-delay:-1s"/>
+  <rect class="b" x="254" y="168" width="7" height="56" rx="3.5" style="animation-delay:-.4s"/>
+  <rect class="b" x="268" y="180" width="7" height="32" rx="3.5" style="animation-delay:-.8s"/>
+  <text class="cap" x="240" y="296" text-anchor="middle">readiness, 0 to 100</text>
+
+  <text class="w w1" x="240" y="348" text-anchor="middle">DSA</text>
+  <text class="w w2" x="240" y="348" text-anchor="middle">Low-level design</text>
+  <text class="w w3" x="240" y="348" text-anchor="middle">System design</text>
+  <text class="w w4" x="240" y="348" text-anchor="middle">Technical</text>
+  <text class="w w5" x="240" y="348" text-anchor="middle">Behavioural</text>
+
+  <text class="title" x="240" y="420" text-anchor="middle">PrepPilot</text>
+  <text class="tag" x="240" y="456" text-anchor="middle">Rehearse the interview until it is real.</text>
+  <line class="rule" x1="200" y1="484" x2="280" y2="484"/>
+
+  <text class="bill" x="240" y="512" text-anchor="middle">Starring Gemini Live and Next.js 16, with tRPC,</text>
+  <text class="bill" x="240" y="532" text-anchor="middle">PostgreSQL, Drizzle and Clerk</text>
+
+  <text class="fig" x="90"  y="590" text-anchor="middle">5</text>
+  <text class="cap" x="90"  y="610" text-anchor="middle">round types</text>
+  <text class="fig" x="240" y="590" text-anchor="middle">150</text>
+  <text class="cap" x="240" y="610" text-anchor="middle">top problems per company</text>
+  <text class="fig" x="390" y="590" text-anchor="middle">4</text>
+  <text class="cap" x="390" y="610" text-anchor="middle">scoring criteria</text>
+
+  <text class="cap" x="240" y="660" text-anchor="middle">An AI mock interview platform, 2026</text>
+</svg>

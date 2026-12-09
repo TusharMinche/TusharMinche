@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-labelledby="t d">
+  <title id="t">The end</title>
+  <desc id="d">The end. Written, directed and shipped by Tushar Minche. Next scene: something we build together.</desc>
+  <style>
+    svg { --ink: #0b0b0c; --bar: #000000; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a;
+          --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .bg { fill: var(--ink); }
+    .bar { fill: var(--bar); }
+    .end { font: 400 54px var(--serif); fill: var(--paper); }
+    .by { font: italic 18px var(--serif); fill: var(--muted); }
+    .next { font: 400 15px var(--sans); fill: var(--gold); }
+    .in { animation: rise 1.6s cubic-bezier(.2,.7,.2,1) backwards; }
+    .d1 { animation-delay: .4s; } .d2 { animation-delay: 1.4s; } .d3 { animation-delay: 2.2s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .in { animation: none; } }
+  </style>
+  <rect class="bg" width="1000" height="230"/>
+  <rect class="bar" width="1000" height="26"/>
+  <rect class="bar" y="204" width="1000" height="26"/>
+  <text class="end in d1" x="500" y="104" text-anchor="middle">The end</text>
+  <text class="by in d2" x="500" y="146" text-anchor="middle">Written, directed and shipped by Tushar Minche</text>
+  <text class="next in d3" x="500" y="178" text-anchor="middle">Next scene: something we build together</text>
+</svg>

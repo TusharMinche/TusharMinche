@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Credits: skills</title>
+  <desc id="d">Languages: TypeScript, JavaScript, Python, C++, SQL. Backend: Node.js, NestJS, Express, tRPC, REST, WebSockets. Frontend: React, Next.js, Tailwind CSS, Redux Toolkit. Data: PostgreSQL, MongoDB, Redis, Drizzle ORM. Cloud: AWS Lambda, S3, SQS, EventBridge, Vercel, Docker. AI: Claude, Gemini Live, OCR, prompt engineering. Practice: 300+ DSA problems. Open source: Hacktoberfest 2022, GSSoC. Education: B.E. in AI and ML, Savitribai Phule Pune University, 2025.</desc>
+  <style>
+    svg { --ink: #0b0b0c; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a;
+          --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .bg { fill: var(--ink); }
+    .label { font: 400 15px var(--sans); fill: var(--muted); }
+    .role { font: italic 17px var(--serif); fill: var(--gold); }
+    .who { font: 400 17px var(--sans); fill: var(--paper); }
+    .roll { animation: roll 24s linear infinite; }
+    @keyframes roll { from { transform: translateY(0); } to { transform: translateY(-396px); } }
+    @media (prefers-reduced-motion: reduce) { .roll { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="win"><rect x="0" y="70" width="1000" height="290"/></clipPath>
+    <linearGradient id="fadeTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0c"/><stop offset="1" stop-color="#0b0b0c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0c" stop-opacity="0"/><stop offset="1" stop-color="#0b0b0c"/>
+    </linearGradient>
+    <g id="list">
+      <text class="role" x="470" y="0"   text-anchor="end">Languages</text><text class="who" x="510" y="0">TypeScript, JavaScript, Python, C++, SQL</text>
+      <text class="role" x="470" y="44"  text-anchor="end">Backend</text><text class="who" x="510" y="44">Node.js, NestJS, Express, tRPC, REST, WebSockets</text>
+      <text class="role" x="470" y="88"  text-anchor="end">Frontend</text><text class="who" x="510" y="88">React, Next.js, Tailwind CSS, Redux Toolkit</text>
+      <text class="role" x="470" y="132" text-anchor="end">Data</text><text class="who" x="510" y="132">PostgreSQL, MongoDB, Redis, Drizzle ORM</text>
+      <text class="role" x="470" y="176" text-anchor="end">Cloud</text><text class="who" x="510" y="176">AWS Lambda, S3, SQS, EventBridge, Vercel, Docker</text>
+      <text class="role" x="470" y="220" text-anchor="end">AI</text><text class="who" x="510" y="220">Claude, Gemini Live, OCR, prompt engineering</text>
+      <text class="role" x="470" y="264" text-anchor="end">Practice</text><text class="who" x="510" y="264">300+ DSA problems</text>
+      <text class="role" x="470" y="308" text-anchor="end">Open source</text><text class="who" x="510" y="308">Hacktoberfest 2022, GSSoC</text>
+      <text class="role" x="470" y="352" text-anchor="end">Education</text><text class="who" x="510" y="352">B.E. in AI and ML, SPPU, 2025</text>
+    </g>
+  </defs>
+  <rect class="bg" width="1000" height="380"/>
+  <text class="label" x="500" y="44" text-anchor="middle">Credits</text>
+
+  <g clip-path="url(#win)">
+    <g class="roll">
+      <use href="#list" y="110"/>
+      <use href="#list" y="506"/>
+    </g>
+  </g>
+  <rect x="0" y="70" width="1000" height="56" fill="url(#fadeTop)"/>
+  <rect x="0" y="304" width="1000" height="56" fill="url(#fadeBottom)"/>
+</svg>

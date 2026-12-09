@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-labelledby="t d">
+  <title id="t">Tushar Minche</title>
+  <desc id="d">Opening title card: Tushar Minche, Software Development Engineer at a YC-backed insurtech, building with Next.js, Node.js, PostgreSQL and AI.</desc>
+  <style>
+    svg { --ink: #0b0b0c; --bar: #000000; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a;
+          --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .bg { fill: var(--ink); }
+    .bar { fill: var(--bar); }
+    .beam { opacity: .55; animation: beam 6s ease-in-out infinite; }
+    .grain { opacity: .07; animation: flicker .9s steps(3) infinite; }
+    .pre { font: italic 18px var(--serif); fill: var(--muted); }
+    .name { font: 400 76px var(--serif); fill: var(--paper); }
+    .rule { stroke: var(--gold); stroke-width: 1.5; transform-box: fill-box; transform-origin: center; }
+    .role { font: 400 21px var(--serif); fill: var(--paper); opacity: .86; }
+    .stack { font: 400 16px var(--sans); fill: var(--gold); }
+    .in { animation: rise 1.4s cubic-bezier(.2,.7,.2,1) backwards; }
+    .d1 { animation-delay: .3s; } .d2 { animation-delay: 1.1s; } .d4 { animation-delay: 2.4s; } .d5 { animation-delay: 3s; }
+    .draw { animation: draw 1.2s cubic-bezier(.6,0,.2,1) 1.9s backwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes beam { 0%, 100% { opacity: .45; } 50% { opacity: .65; } }
+    @keyframes flicker { 0% { opacity: .05; } 50% { opacity: .09; } 100% { opacity: .06; } }
+    @media (prefers-reduced-motion: reduce) { .in, .draw, .beam, .grain { animation: none; } }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="0%" r="75%">
+      <stop offset="0" stop-color="#efe9dc" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#efe9dc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+  </defs>
+  <rect class="bg" width="1000" height="420"/>
+  <ellipse class="beam" cx="500" cy="0" rx="560" ry="330" fill="url(#glow)"/>
+  <rect class="grain" width="1000" height="420" filter="url(#noise)"/>
+  <rect class="bar" width="1000" height="34"/>
+  <rect class="bar" y="386" width="1000" height="34"/>
+
+  <text class="pre in d1" x="500" y="128" text-anchor="middle">a story told in production code</text>
+  <text class="name in d2" x="500" y="214" text-anchor="middle">Tushar Minche</text>
+  <line class="rule draw" x1="400" y1="246" x2="600" y2="246"/>
+  <text class="role in d4" x="500" y="292" text-anchor="middle">Software Development Engineer at a YC-backed insurtech</text>
+  <text class="stack in d5" x="500" y="330" text-anchor="middle">Next.js, Node.js, PostgreSQL and AI systems that ship</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 700" width="480" height="700" role="img" aria-labelledby="t d">
+  <title id="t">MeetTranslate</title>
+  <desc id="d">Movie poster for MeetTranslate, a Chrome extension for two-way live translation on Google Meet with Gemini Live, TypeScript, WebSockets, Next.js and PostgreSQL. 78 languages, 2.2 to 3.8 s median lag, 60 to 80 ms pipeline overhead.</desc>
+  <style>
+    svg { --ink: #0b0b0c; --paper: #efe9dc; --muted: #8c867b; --gold: #d9b46a; --sea: #4f9e93;
+          --serif: Georgia, 'Times New Roman', serif; --sans: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .bg { fill: var(--ink); }
+    .label { font: 400 14px var(--sans); fill: var(--muted); }
+    .b { transform-box: fill-box; transform-origin: center; animation: talk 1.3s ease-in-out infinite; }
+    .you { fill: var(--paper); opacity: .7; }
+    .them { fill: var(--sea); }
+    .seam { stroke: var(--gold); stroke-opacity: .5; }
+    .w { font: 400 34px var(--serif); fill: var(--paper); opacity: 0; animation: cycle 8s infinite; }
+    .w1 { opacity: 1; animation-delay: 0s; } .w2 { animation-delay: 2s; } .w3 { animation-delay: 4s; } .w4 { animation-delay: 6s; }
+    .title { font: 400 50px var(--serif); fill: var(--paper); }
+    .tag { font: italic 18px var(--serif); fill: var(--muted); }
+    .rule { stroke: var(--gold); stroke-width: 1.2; }
+    .bill { font: 400 13px var(--sans); fill: var(--paper); opacity: .72; }
+    .fig { font: 400 24px var(--serif); fill: var(--gold); }
+    .cap { font: 400 12px var(--sans); fill: var(--muted); }
+    @keyframes talk { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+    @keyframes cycle { 0% { opacity: 0; } 5%, 20% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .b, .w { animation: none; } .w1 { opacity: 1; } }
+  </style>
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#4f9e93" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#4f9e93" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect class="bg" width="480" height="700"/>
+  <rect width="480" height="420" fill="url(#glow)"/>
+  <rect x="12" y="12" width="456" height="676" fill="none" stroke="#d9b46a" stroke-opacity=".22"/>
+
+  <text class="label" x="240" y="56" text-anchor="middle">Now showing</text>
+
+  <!-- you speak (left) and they hear (right) -->
+  <g>
+    <rect class="b you" x="66"  y="166" width="7" height="48" rx="3.5" style="animation-delay:-.1s"/>
+    <rect class="b you" x="82"  y="150" width="7" height="80" rx="3.5" style="animation-delay:-.5s"/>
+    <rect class="b you" x="98"  y="136" width="7" height="108" rx="3.5" style="animation-delay:-.9s"/>
+    <rect class="b you" x="114" y="156" width="7" height="68" rx="3.5" style="animation-delay:-.3s"/>
+    <rect class="b you" x="130" y="128" width="7" height="124" rx="3.5" style="animation-delay:-.7s"/>
+    <rect class="b you" x="146" y="146" width="7" height="88" rx="3.5" style="animation-delay:-1.1s"/>
+    <rect class="b you" x="162" y="160" width="7" height="60" rx="3.5" style="animation-delay:-.2s"/>
+    <rect class="b you" x="178" y="140" width="7" height="100" rx="3.5" style="animation-delay:-.6s"/>
+    <rect class="b you" x="194" y="164" width="7" height="52" rx="3.5" style="animation-delay:-1s"/>
+    <rect class="b you" x="210" y="172" width="7" height="36" rx="3.5" style="animation-delay:-.4s"/>
+    <line class="seam" x1="240" y1="118" x2="240" y2="262"/>
+    <rect class="b them" x="263" y="172" width="7" height="36" rx="3.5" style="animation-delay:-.75s"/>
+    <rect class="b them" x="279" y="160" width="7" height="60" rx="3.5" style="animation-delay:-.15s"/>
+    <rect class="b them" x="295" y="138" width="7" height="104" rx="3.5" style="animation-delay:-.55s"/>
+    <rect class="b them" x="311" y="152" width="7" height="76" rx="3.5" style="animation-delay:-.95s"/>
+    <rect class="b them" x="327" y="130" width="7" height="120" rx="3.5" style="animation-delay:-.35s"/>
+    <rect class="b them" x="343" y="148" width="7" height="84" rx="3.5" style="animation-delay:-1.15s"/>
+    <rect class="b them" x="359" y="162" width="7" height="56" rx="3.5" style="animation-delay:-.45s"/>
+    <rect class="b them" x="375" y="142" width="7" height="96" rx="3.5" style="animation-delay:-.85s"/>
+    <rect class="b them" x="391" y="166" width="7" height="48" rx="3.5" style="animation-delay:-.25s"/>
+    <rect class="b them" x="407" y="174" width="7" height="32" rx="3.5" style="animation-delay:-.65s"/>
+  </g>
+
+  <text class="w w1" x="240" y="318" text-anchor="middle">Hello</text>
+  <text class="w w2" x="240" y="318" text-anchor="middle">नमस्ते</text>
+  <text class="w w3" x="240" y="318" text-anchor="middle">Bonjour</text>
+  <text class="w w4" x="240" y="318" text-anchor="middle">Hola</text>
+
+  <text class="title" x="240" y="410" text-anchor="middle">MeetTranslate</text>
+  <text class="tag" x="240" y="446" text-anchor="middle">Speak your language. They hear theirs.</text>
+  <line class="rule" x1="200" y1="476" x2="280" y2="476"/>
+
+  <text class="bill" x="240" y="506" text-anchor="middle">Starring Gemini Live and TypeScript, with WebSockets,</text>
+  <text class="bill" x="240" y="526" text-anchor="middle">Next.js and PostgreSQL on Vercel</text>
+
+  <text class="fig" x="90"  y="584" text-anchor="middle">78</text>
+  <text class="cap" x="90"  y="604" text-anchor="middle">languages</text>
+  <text class="fig" x="240" y="584" text-anchor="middle">2.2–3.8 s</text>
+  <text class="cap" x="240" y="604" text-anchor="middle">median lag</text>
+  <text class="fig" x="390" y="584" text-anchor="middle">60–80 ms</text>
+  <text class="cap" x="390" y="604" text-anchor="middle">pipeline overhead</text>
+
+  <text class="cap" x="240" y="660" text-anchor="middle">A Chrome extension for Google Meet, 2026</text>
+</svg>
